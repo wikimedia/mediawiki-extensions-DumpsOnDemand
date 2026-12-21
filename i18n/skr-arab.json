@@ -1,0 +1,31 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"dumpsondemand-desc": "خاص حق آلے ورتن آلیاں کوں ڈیٹابیس ڈمپ منگݨ دی اجازت ݙیندی ہے",
+	"dumpsondemand-extensionname": "ڈمپس آن ڈیمانڈ",
+	"requestdump": "ڈیٹا بیس ڈمپ دی درخواست کرو",
+	"requestdump-text": "ڈیٹا بیس ڈمپ ذاتی بیک اپ یا دیکھ بھال بوٹاں کیتے ورتے ونڄ سڳدن۔ ساریاں درخواستاں [[Special:Log/dumprequest|ڈیٹا بیس ڈمپ درخواست لاگ]] وچ درج تھیندیاں ہن۔",
+	"dumpsondemand-current-revisions": "صرف موجودہ نظرثانیاں نال سارے صفحے",
+	"dumpsondemand-current-revisions-help": "ایہ ورژن بوٹ ورتݨ کیتے سب توں موزوں ہے۔",
+	"dumpsondemand-all-revisions": "اپݨی تاریخ نال سارے صفحے",
+	"dumpsondemand-all-revisions-help": "ایہ ورژن بیک اپ کیتے سب توں موزوں ہے۔ انتباہ: ایہ فائل ٻہوں وݙی تھی سڳدی ہے!",
+	"dumpsondemand-request-dump-button-label": "نواں ڈمپ منگو",
+	"dumpsondemand-dump-already-requested": "ڈمپ پہلے منگیا ڳئے",
+	"dumpsondemand-dump-unavailable": "ایہ ڈمپ حالے بݨایا کائنی ڳیا",
+	"log-name-dumprequest": "ڈیٹا بیس ڈمپ درخواست لاگ",
+	"log-description-dumprequest": "ایہہ واقعات اوں ویلے دا کھوج رکھیندے ہن جݙاں ڈیٹا بیس ڈمپ دی درخواست کیتی ویندی ہے۔",
+	"logentry-dumprequest": "ڈیٹا بیس ڈمپ دی {{GENDER:$2|درخواست کیتی}}",
+	"right-dumpsondemand": "لوڑ پوݨ تے ڈیٹا بیس ڈمپ دی درخواست کرو",
+	"action-dumpsondemand": "منگݨ تے ڈیٹابیس ڈمپ منگو",
+	"right-dumprequestlog": "ڈیٹا بیس ڈمپ درخواست آلی لاگ ویکھو",
+	"action-dumprequestlog": "ڈیٹابیس ڈمپ درخواست لاگ ݙیکھو",
+	"right-dumpsondemand-limit-exempt": "ڈیٹا بیس ڈمپ دی درخواست کرݨ دی ویلے دی حد کوں نظر انداز کرو",
+	"action-dumpsondemand-limit-exempt": "ڈیٹابیس ڈمپ منگݨ دی ویلا حد نظر انداز کرو",
+	"dumpsondemand-dump-requested": "ڈمپ منگیا ڳئے۔",
+	"dumpsondemand-filetype-gz": "ڈمپ gzip دٻی XML فائل دے طور تے ݙتے ویسن۔",
+	"dumpsondemand-filetype-bz2": "ڈمپ bzip2 دٻی XML فائل دے طور تے ݙتے ویسن۔",
+	"dumpsondemand-filetype-zip": "ڈمپ ZIP فائل وچ ݙتے ویسن۔"
+}
